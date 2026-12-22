@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Prije javne objave: potvrditi sadržaj, pokrenuti priprema-seo.py sa domenom.
